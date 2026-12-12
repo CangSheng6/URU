@@ -1,0 +1,18 @@
+{
+    "dataset": "MealRec+H",
+    "seed": 2026,
+    "epochs": 100,
+    "lr": 0.002,
+    "push_mode": "sq",
+    "ablation": "full",
+    "tau": 0.5,
+    "alpha_topo": 0.1,
+    "lambda_rank": 0.7,
+    "lambda_rep": 0.1,
+    "lambda_bi": 0.08,
+    "lambda_js": 0.02,
+    "margin": 0.5,
+    "forget_weight": 0.2,
+    "hard_k": 100,
+    "res_scale": 0.05
+}

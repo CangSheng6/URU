@@ -1,0 +1,18 @@
+{
+    "model": "BGCN",
+    "dataset": "MealRec+H",
+    "seed": 2026,
+    "epochs": 100,
+    "lr": 0.002,
+    "push_mode": "sq",
+    "ablation": "full",
+    "margin": 1.0,
+    "tau": 1.0,
+    "lambda_rank": 0.08,
+    "lambda_rep": 0.1,
+    "lambda_bi": 0.02,
+    "lambda_js": 0.001,
+    "forget_weight": 0.5,
+    "hard_k": 50,
+    "res_scale": 0.03
+}
